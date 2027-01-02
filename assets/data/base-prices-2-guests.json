@@ -6,8 +6,8 @@
     "children": 0
   },
   "coverage": {
-    "start": "2027-01-01",
-    "end": "2028-01-02"
+    "start": "2027-01-02",
+    "end": "2028-01-03"
   },
   "source": "Beds24 standard offer 1",
   "rooms": {
@@ -432,5 +432,5 @@
       }
     }
   },
-  "generatedAt": "2027-01-01T12:45:43.620Z"
+  "generatedAt": "2027-01-02T11:26:50.080Z"
 }
